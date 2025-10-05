@@ -1,4 +1,5 @@
 Summary
+
 MAYA-SAR is a specialized SAR processing pipeline focused on mapping ecological change through multi-temporal analysis of VV/VH polarization data. Operating over the 2018-2025 period, the system provides automated processing from raw satellite data to ecological change products, supporting research and monitoring applications in forestry, agriculture, conservation, and land use planning. The dual-polarization approach enables detailed characterization of vegetation structure and surface properties, while the multi-year temporal scope supports detection of both gradual trends and abrupt changes in ecological systems.
 
 MAYA-SAR Overview
